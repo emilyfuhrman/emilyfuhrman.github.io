@@ -24,11 +24,11 @@ There is no single way to compute the geographic center of a region. And there a
 
 The decisions involved in a center calculation are diverse. You can compute the center of a political boundary, a cultural concept, or a land mass. You can choose to include islands or exclude large bodies of water. You can derive a center based on a thematic overlay, such as population density, or choose to incorporate elevation. You select a projection that distorts the area in question. Establishing centricity is deceptively ambiguous. And for every center of Europe, therefore, a surrounding Europe takes shape, which is different from the others.
 
-These maps represent two imagined geographies that use the methodology and coordinates of previous center definitions to form the composite Europe of which the center is a single point. The resultant territories are the union and intersection of the "implied" Europes derived differently from eight center claimants&mdash;located in Poland, Slovakia, Ukraine, the Czech Republic, Sweden, Lithuania, Belarus, and Estonia&mdash;their corresponding center coordinates aligned on a single location. 
+These maps represent two chimeric geographies that use the methodology and coordinates of previous center definitions to form the composite Europe of which the center is a single point. The resultant territories are the union and intersection of the "implied" Europes derived differently from eight center claimants&mdash;located in Poland, Slovakia, Ukraine, the Czech Republic, Sweden, Lithuania, Belarus, and Estonia&mdash;their corresponding center coordinates aligned on a single location. 
 
 {% include process.html file="CompositeMap_Process.mp4" cap="The eight implied Europes, their centers aligned on a single point." %}
 
-The territory that enables each claimant to be possible is, as a result, a non-place, formed of concession, modification, inclusion, and omission.
+The territory that enables each claimant to be possible is, as a result, a nonexistent place, formed of concession, modification, inclusion, and omission.
 
 
 
