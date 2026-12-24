@@ -6,9 +6,9 @@ post_path: the-center-of-europe
 category: portfolio
 images:
   - ext: CompositeMap_1.0_Intersection.jpg
-    cap: "The intersection formed by aligning the coordinates of all claimants to the center of Europe and the surrounding Europe each implies: Suchowola, Poland (1775); Kremnické Bane, Slovakia (1815); Dilove, Ukraine (1887); Tillenberg (Dyleň), Czech Republic (1865); Landskrona, Sweden (1988); Girija, Lithuania (1989); Polotsk, Belarus (2000); and Saaremaa, Estonia (2008)."
+    cap: "The intersection formed by aligning the coordinates of eight claimants to the center of Europe and the surrounding Europe each implies: Suchowola, Poland (1775); Kremnické Bane, Slovakia (1815); Dilove, Ukraine (1887); Tillenberg (Dyleň), Czech Republic (1865); Landskrona, Sweden (1988); Girija, Lithuania (1989); Polotsk, Belarus (2000); and Saaremaa, Estonia (2008)."
   - ext: CompositeMap_1.0_Union.jpg
-    cap: "The contiguous area formed by aligning the coordinates of all claimants to the center of Europe and the surrounding Europe each implies: Suchowola, Poland (1775); Kremnické Bane, Slovakia (1815); Dilove, Ukraine (1887); Tillenberg (Dyleň), Czech Republic (1865); Landskrona, Sweden (1988); Girija, Lithuania (1989); Polotsk, Belarus (2000); and Saaremaa, Estonia (2008)."
+    cap: "The contiguous area formed by aligning the coordinates of eight claimants to the center of Europe and the surrounding Europe each implies: Suchowola, Poland (1775); Kremnické Bane, Slovakia (1815); Dilove, Ukraine (1887); Tillenberg (Dyleň), Czech Republic (1865); Landskrona, Sweden (1988); Girija, Lithuania (1989); Polotsk, Belarus (2000); and Saaremaa, Estonia (2008)."
 tools:
   - QGIS
   - D3.js
